@@ -129,14 +129,14 @@
             <p class="text-sm muted mb-4">The contribution attempt was submitted as FastAPI PR <a class="text-blue-600 dark:text-cyan-400 underline" href="https://github.com/fastapi/fastapi/pull/16676" target="_blank" rel="noopener noreferrer">#16676</a> on 3 November 2026.</p>
             <ul class="list-disc pl-5 space-y-2 text-sm muted prose-copy">
               <li>Added an “Advanced parameter options” section to <code>docs/en/docs/tutorial/query-params.md</code>, covering <code>validate_default</code>, <code>union_mode</code>, <code>fail_fast</code>, compiled-regex <code>pattern</code>, callable <code>json_schema_extra</code>, and Pydantic <code>Discriminator</code>.</li>
-              <li>Added a runnable tutorial example at <code>docs_src/query_params/tutorial008_an_py310.py</code>.</li>
+              <li>Prepared an AI-assisted tutorial example at <code>docs_src/query_params/tutorial008_an_py310.py</code> and validated its Python syntax / AST.</li>
               <li>Cross-checked relevant FastAPI parameter source and docstrings, along with tests covering default validation, field options, and union/discriminator behaviour.</li>
               <li>Python syntax / AST validation passed.</li>
             </ul>
           </div>
           <h3 class="font-bold mt-7 mb-3">Tools and operating constraints</h3>
           <div class="flex flex-wrap gap-2">
-            <span class="code-chip rounded-lg px-3 py-2 bg-slate-100 dark:bg-slate-800">Hermes Desktop</span><span class="code-chip rounded-lg px-3 py-2 bg-slate-100 dark:bg-slate-800">OpenRouter models</span><span class="code-chip rounded-lg px-3 py-2 bg-slate-100 dark:bg-slate-800">Python</span><span class="code-chip rounded-lg px-3 py-2 bg-slate-100 dark:bg-slate-800">GitHub CLI / API</span><span class="code-chip rounded-lg px-3 py-2 bg-slate-100 dark:bg-slate-800">Optional Ollama / Gemma 2B</span>
+            <span class="code-chip rounded-lg px-3 py-2 bg-slate-100 dark:bg-slate-800">Hermes Desktop</span><span class="code-chip rounded-lg px-3 py-2 bg-slate-100 dark:bg-slate-800">OpenRouter models</span><span class="code-chip rounded-lg px-3 py-2 bg-slate-100 dark:bg-slate-800">Python · AI-assisted prototyping / review</span><span class="code-chip rounded-lg px-3 py-2 bg-slate-100 dark:bg-slate-800">GitHub CLI / API</span><span class="code-chip rounded-lg px-3 py-2 bg-slate-100 dark:bg-slate-800">Optional Ollama / Gemma 2B</span>
           </div>
           <p class="text-sm muted prose-copy mt-4">The prototype followed a free-first, no-additional-spend constraint. Model and tool selection were tested in the Hermes configuration; the workflow was not dependent on one model being able to perform every step.</p>
         </section>
