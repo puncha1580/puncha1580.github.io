@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A product case study on designing an agentic workflow that connects upstream software changes to evidence-backed documentation improvements.">
+  <title>From Code Change to Documentation Intelligence | Puneet Chadha</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>
+    tailwind.config = { darkMode: 'class', theme: { extend: { fontFamily: { sans: ['Inter','sans-serif'], mono: ['JetBrains Mono','monospace'] } } } };
+    try { if (localStorage.getItem('theme') === 'dark') document.documentElement.classList.add('dark'); } catch (e) {}
+  </script>
+  <style>
+    body{background:#FAF9F6;color:#0F172A;font-family:Inter,sans-serif;transition:background .2s,color .2s}
+    html.dark body{background:#080B11;color:#E2E8F0}
+    .panel{background:#fff;border:1px solid #E2E8F0;box-shadow:0 1px 3px rgba(0,0,0,.04)}
+    html.dark .panel{background:#0F1523;border-color:#1F293D;box-shadow:none}
+    .eyebrow{font:600 11px 'JetBrains Mono',monospace;letter-spacing:.08em;text-transform:uppercase}
+    .prose-copy{line-height:1.8}
+    .section-rule{border-color:#E2E8F0} html.dark .section-rule{border-color:#1F293D}
+    .muted{color:#64748B} html.dark .muted{color:#94A3B8}
+    .code-chip{font:500 11px 'JetBrains Mono',monospace}
+  </style>
+</head>
+<body class="min-h-screen antialiased">
+  <header class="sticky top-0 z-40 bg-white/90 dark:bg-[#080B11]/90 backdrop-blur-md border-b border-slate-200 dark:border-slate-800">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="../index.html#hero" class="flex items-center gap-3">
+        <span class="w-10 h-10 rounded-xl bg-gradient-to-br from-blue-600 to-indigo-600 flex items-center justify-center font-mono font-bold text-white text-sm">PC</span>
+        <span><span class="block font-bold text-slate-900 dark:text-white">Puneet Chadha</span><span class="block text-[10px] font-mono text-slate-500 dark:text-slate-400">PRODUCT CASE STUDY</span></span>
+      </a>
+      <div class="flex items-center gap-3">
+        <a href="../index.html#case-studies" class="hidden sm:inline text-xs font-mono text-slate-600 dark:text-slate-300 hover:text-blue-600">All case studies</a>
+        <button id="btn-theme-toggle" class="p-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 text-slate-700 dark:text-slate-300" title="Toggle Light/Dark Theme" aria-label="Toggle light and dark theme">
+          <i id="theme-icon-sun" data-lucide="sun" class="w-4 h-4 hidden dark:inline"></i><i id="theme-icon-moon" data-lucide="moon" class="w-4 h-4 inline dark:hidden"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="py-16 sm:py-20 border-b border-slate-200 dark:border-slate-800 bg-white dark:bg-[#080B11]">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="flex flex-wrap gap-2 mb-6">
+          <span class="eyebrow px-3 py-1.5 rounded-full bg-blue-50 dark:bg-blue-950/40 text-blue-700 dark:text-blue-300 border border-blue-200 dark:border-blue-800">Product discovery</span>
+          <span class="eyebrow px-3 py-1.5 rounded-full bg-teal-50 dark:bg-teal-950/40 text-teal-700 dark:text-teal-300 border border-teal-200 dark:border-teal-800">Agentic workflows</span>
+          <span class="eyebrow px-3 py-1.5 rounded-full bg-indigo-50 dark:bg-indigo-950/40 text-indigo-700 dark:text-indigo-300 border border-indigo-200 dark:border-indigo-800">Developer documentation</span>
+        </div>
+        <p class="eyebrow text-blue-600 dark:text-cyan-400 mb-3">2026 · FastAPI pilot · Product concept, discovery & execution</p>
+        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight text-slate-950 dark:text-white max-w-4xl">From code change to <span class="text-blue-600 dark:text-cyan-400">documentation intelligence.</span></h1>
+        <p class="text-lg sm:text-xl text-slate-600 dark:text-slate-300 leading-relaxed max-w-3xl mt-6">Designing an agentic workflow to discover documentation gaps in evolving software, build evidence-backed improvements, and prepare contributions for human review.</p>
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mt-10 max-w-4xl">
+          <div class="panel rounded-xl p-4"><div class="eyebrow muted">Pilot</div><div class="font-bold mt-1">FastAPI</div></div>
+          <div class="panel rounded-xl p-4"><div class="eyebrow muted">Period</div><div class="font-bold mt-1">2026</div></div>
+          <div class="panel rounded-xl p-4"><div class="eyebrow muted">Approach</div><div class="font-bold mt-1">Evidence-led</div></div>
+          <div class="panel rounded-xl p-4"><div class="eyebrow muted">Publication</div><div class="font-bold mt-1">Human-approved</div></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-12 grid lg:grid-cols-[220px_1fr] gap-10">
+      <aside class="lg:sticky lg:top-24 lg:self-start">
+        <p class="eyebrow muted mb-3">On this page</p>
+        <nav class="flex lg:flex-col flex-wrap gap-x-4 gap-y-2 text-sm text-slate-600 dark:text-slate-300">
+          <a href="#summary" class="hover:text-blue-600">Overview</a><a href="#problem" class="hover:text-blue-600">Problem</a><a href="#discovery" class="hover:text-blue-600">Discovery</a><a href="#approach" class="hover:text-blue-600">Product approach</a><a href="#pilot" class="hover:text-blue-600">FastAPI pilot</a><a href="#evidence" class="hover:text-blue-600">Evidence & limits</a><a href="#learning" class="hover:text-blue-600">Learnings</a><a href="#next" class="hover:text-blue-600">Next iteration</a>
+        </nav>
+      </aside>
+
+      <article class="min-w-0 space-y-14">
+        <section id="summary">
+          <p class="eyebrow text-teal-600 dark:text-teal-400 mb-3">01 / Executive summary</p>
+          <h2 class="text-2xl sm:text-3xl font-bold tracking-tight mb-4">Documentation should evolve with the software it explains.</h2>
+          <p class="prose-copy muted">Software repositories change continuously. A code change may introduce a new parameter, alter behaviour, or create a new developer task without making the corresponding documentation impact immediately obvious. This project explores an agentic workflow that investigates upstream changes, traces their technical implications to repository evidence, assesses documentation and learning-resource impact, and prepares a contribution for a person to review.</p>
+          <p class="prose-copy muted mt-4">The intended product is not a generic LLM tutorial writer or an autonomous publishing bot. It is a reusable, evidence-oriented documentation intelligence workflow with explicit human approval before publication.</p>
+        </section>
+
+        <section id="problem" class="border-t section-rule pt-10">
+          <p class="eyebrow text-teal-600 dark:text-teal-400 mb-3">02 / Problem space</p>
+          <h2 class="text-2xl font-bold mb-4">The gap between a merged code change and an updated learning experience</h2>
+          <div class="panel rounded-2xl p-6 mb-5">
+            <p class="eyebrow text-blue-600 dark:text-cyan-400 mb-2">Problem statement</p>
+            <p class="text-lg font-semibold leading-relaxed">When software changes, documentation contributors need to identify which user-facing explanations, examples, and learning resources are affected, then verify and prepare accurate updates. This work can require manual investigation across source code, tests, existing documentation, and project conventions.</p>
+          </div>
+          <p class="prose-copy muted">The product hypothesis is that an agentic workflow can reduce the effort involved in detecting and preparing documentation updates by connecting proposed changes to evidence in the repository. The hypothesis does not assume that an agent can determine every user impact or replace maintainer judgement.</p>
+        </section>
+
+        <section id="discovery" class="border-t section-rule pt-10">
+          <p class="eyebrow text-teal-600 dark:text-teal-400 mb-3">03 / Discovery & users</p>
+          <h2 class="text-2xl font-bold mb-5">Who experiences the workflow?</h2>
+          <div class="grid sm:grid-cols-3 gap-4">
+            <div class="panel rounded-xl p-5"><h3 class="font-bold mb-2">Documentation contributor</h3><p class="text-sm muted prose-copy">Needs to discover affected topics, understand implementation changes, and prepare technically accurate examples.</p></div>
+            <div class="panel rounded-xl p-5"><h3 class="font-bold mb-2">Maintainer / reviewer</h3><p class="text-sm muted prose-copy">Needs changes that follow repository conventions, have traceable evidence, and are easy to inspect.</p></div>
+            <div class="panel rounded-xl p-5"><h3 class="font-bold mb-2">Developer advocate</h3><p class="text-sm muted prose-copy">Needs to keep tutorials and learning journeys aligned with evolving product capabilities.</p></div>
+          </div>
+          <h3 class="font-bold mt-7 mb-3">Assumptions to validate</h3>
+          <ul class="list-disc pl-5 space-y-2 text-sm muted prose-copy">
+            <li>Repository changes contain enough traceable evidence to identify likely documentation impact.</li>
+            <li>Contributors would value a ranked, evidence-backed list of affected documentation locations.</li>
+            <li>Generated draft changes can meet project style and technical expectations after human review.</li>
+            <li>Maintainers will accept AI-assisted contributions when provenance, disclosure, and authorship expectations are respected.</li>
+          </ul>
+          <p class="text-xs muted mt-4">These are product assumptions, not validated user-research findings.</p>
+        </section>
+
+        <section id="approach" class="border-t section-rule pt-10">
+          <p class="eyebrow text-teal-600 dark:text-teal-400 mb-3">04 / Product approach</p>
+          <h2 class="text-2xl font-bold mb-5">A controlled workflow, not a one-shot generation prompt</h2>
+          <div class="grid sm:grid-cols-5 gap-3">
+            <div class="panel rounded-xl p-4"><div class="code-chip text-blue-600 dark:text-cyan-400">01 · DISCOVER</div><h3 class="font-bold mt-2">Find</h3><p class="text-xs muted mt-2">Identify upstream changes and repository context.</p></div>
+            <div class="panel rounded-xl p-4"><div class="code-chip text-blue-600 dark:text-cyan-400">02 · INVESTIGATE</div><h3 class="font-bold mt-2">Trace</h3><p class="text-xs muted mt-2">Inspect source code, tests, docs, and change details.</p></div>
+            <div class="panel rounded-xl p-4"><div class="code-chip text-blue-600 dark:text-cyan-400">03 · ASSESS</div><h3 class="font-bold mt-2">Prioritise</h3><p class="text-xs muted mt-2">Identify likely gaps and record supporting evidence.</p></div>
+            <div class="panel rounded-xl p-4"><div class="code-chip text-blue-600 dark:text-cyan-400">04 · PREPARE</div><h3 class="font-bold mt-2">Draft</h3><p class="text-xs muted mt-2">Prepare documentation and runnable examples.</p></div>
+            <div class="panel rounded-xl p-4"><div class="code-chip text-blue-600 dark:text-cyan-400">05 · REVIEW</div><h3 class="font-bold mt-2">Approve</h3><p class="text-xs muted mt-2">Validate, disclose provenance, and request human approval.</p></div>
+          </div>
+          <p class="prose-copy muted mt-5">The workflow combines agent orchestration with deterministic processing and repository tooling. Human approval remains a required gate for external contribution and publication.</p>
+        </section>
+
+        <section id="pilot" class="border-t section-rule pt-10">
+          <p class="eyebrow text-teal-600 dark:text-teal-400 mb-3">05 / Pilot execution</p>
+          <h2 class="text-2xl font-bold mb-4">FastAPI: translating a parameter change into developer guidance</h2>
+          <p class="prose-copy muted">The first pilot investigated upstream FastAPI PR <a class="text-blue-600 dark:text-cyan-400 underline" href="https://github.com/fastapi/fastapi/pull/16542" target="_blank" rel="noopener">#16542</a>, which added support for Pydantic validation options to request parameters and was merged on 23 October 2026.</p>
+          <div class="panel rounded-2xl p-6 mt-5">
+            <p class="eyebrow muted mb-2">Documentation contribution prepared</p>
+            <h3 class="font-bold text-lg mb-2">“docs: document new parameter validation options from PR #16542”</h3>
+            <p class="text-sm muted mb-4">The contribution attempt was submitted as FastAPI PR <a class="text-blue-600 dark:text-cyan-400 underline" href="https://github.com/fastapi/fastapi/pull/16676" target="_blank" rel="noopener">#16676</a> on 3 November 2026.</p>
+            <ul class="list-disc pl-5 space-y-2 text-sm muted prose-copy">
+              <li>Added an “Advanced parameter options” section to <code>docs/en/docs/tutorial/query-params.md</code>, covering <code>validate_default</code>, <code>union_mode</code>, <code>fail_fast</code>, compiled-regex <code>pattern</code>, callable <code>json_schema_extra</code>, and Pydantic <code>Discriminator</code>.</li>
+              <li>Added a runnable tutorial example at <code>docs_src/query_params/tutorial008_an_py310.py</code>.</li>
+              <li>Cross-checked relevant FastAPI parameter source and docstrings, along with tests covering default validation, field options, and union/discriminator behaviour.</li>
+              <li>Python syntax / AST validation passed.</li>
+            </ul>
+          </div>
+          <h3 class="font-bold mt-7 mb-3">Tools and operating constraints</h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="code-chip rounded-lg px-3 py-2 bg-slate-100 dark:bg-slate-800">Hermes Desktop</span><span class="code-chip rounded-lg px-3 py-2 bg-slate-100 dark:bg-slate-800">OpenRouter models</span><span class="code-chip rounded-lg px-3 py-2 bg-slate-100 dark:bg-slate-800">Python</span><span class="code-chip rounded-lg px-3 py-2 bg-slate-100 dark:bg-slate-800">GitHub CLI / API</span><span class="code-chip rounded-lg px-3 py-2 bg-slate-100 dark:bg-slate-800">Optional Ollama / Gemma 2B</span>
+          </div>
+          <p class="text-sm muted prose-copy mt-4">The prototype followed a free-first, no-additional-spend constraint. Model and tool selection were tested in the Hermes configuration; the workflow was not dependent on one model being able to perform every step.</p>
+        </section>
+
+        <section id="evidence" class="border-t section-rule pt-10">
+          <p class="eyebrow text-teal-600 dark:text-teal-400 mb-3">06 / Outcome, evidence & limits</p>
+          <h2 class="text-2xl font-bold mb-4">A contribution attempt—and a meaningful product signal</h2>
+          <div class="panel rounded-2xl p-6 border-l-4 border-amber-500">
+            <p class="eyebrow text-amber-600 dark:text-amber-400 mb-2">Observed outcome · 3 November 2026</p>
+            <p class="font-semibold leading-relaxed">FastAPI PR #16676 was labelled “maybe-ai” by a maintainer and subsequently closed by the project bot under its AI contribution guidance. No maintainer technical review was recorded.</p>
+            <p class="text-sm muted mt-3">This should not be represented as a technical rejection, a successful merge, or proof of AI authorship. It was a real contribution attempt that exposed community policy and provenance as product constraints.</p>
+          </div>
+          <h3 class="font-bold mt-7 mb-3">What was demonstrated</h3>
+          <ul class="list-disc pl-5 space-y-2 text-sm muted prose-copy">
+            <li>Repository screening and investigation of an upstream change.</li>
+            <li>Evidence-based assessment of documentation impact across code, tests, and existing documentation.</li>
+            <li>Preparation of a documentation update and tutorial example.</li>
+            <li>Syntax-level validation and a GitHub contribution workflow involving a fork, branch, commit, push, and pull request.</li>
+          </ul>
+          <h3 class="font-bold mt-7 mb-3">What was not verified</h3>
+          <ul class="list-disc pl-5 space-y-2 text-sm muted prose-copy">
+            <li>A full MkDocs documentation build was not run because the required dependencies were unavailable.</li>
+            <li>Runtime behaviour against the exact target FastAPI version was not verified; the local environment used FastAPI 0.133.1, older than the target change.</li>
+            <li>No successful upstream merge, maintainer endorsement, production deployment, user adoption, or measured time saving is claimed.</li>
+          </ul>
+        </section>
+
+        <section id="learning" class="border-t section-rule pt-10">
+          <p class="eyebrow text-teal-600 dark:text-teal-400 mb-3">07 / Product learnings</p>
+          <h2 class="text-2xl font-bold mb-5">Technical correctness is only one part of contribution readiness</h2>
+          <div class="space-y-4">
+            <div><h3 class="font-bold">Community policy is a product requirement.</h3><p class="text-sm muted prose-copy mt-1">A technically useful change may still be unacceptable under a project's AI-assistance rules. Repository policy discovery must happen before drafting or submission.</p></div>
+            <div><h3 class="font-bold">Evidence and provenance need to travel with the draft.</h3><p class="text-sm muted prose-copy mt-1">A reviewer should be able to trace claims to source files, tests, upstream changes, and the contributor's own verification.</p></div>
+            <div><h3 class="font-bold">Human approval is necessary, but not sufficient.</h3><p class="text-sm muted prose-copy mt-1">The contributor must also understand disclosure, authorship, licensing, and project-specific expectations before asking for approval to publish.</p></div>
+            <div><h3 class="font-bold">Validation status must be explicit.</h3><p class="text-sm muted prose-copy mt-1">Syntax checks, documentation builds, runtime tests, and maintainer review are different levels of evidence and should never be conflated.</p></div>
+          </div>
+        </section>
+
+        <section id="next" class="border-t section-rule pt-10">
+          <p class="eyebrow text-teal-600 dark:text-teal-400 mb-3">08 / Next iteration</p>
+          <h2 class="text-2xl font-bold mb-4">Make contribution readiness a first-class capability</h2>
+          <ol class="list-decimal pl-5 space-y-3 text-sm muted prose-copy">
+            <li><strong class="text-slate-900 dark:text-white">Repository policy discovery:</strong> inspect contribution guidelines, AI policies, style guides, and licensing requirements before work begins.</li>
+            <li><strong class="text-slate-900 dark:text-white">Evidence and provenance ledger:</strong> retain source references, code/test observations, model-assisted steps, human edits, and validation results.</li>
+            <li><strong class="text-slate-900 dark:text-white">Contribution readiness gate:</strong> block external submission when required checks, disclosures, or approvals are missing.</li>
+            <li><strong class="text-slate-900 dark:text-white">Feedback loop:</strong> capture maintainer responses and use them to improve repository-specific guidance.</li>
+            <li><strong class="text-slate-900 dark:text-white">Success measures:</strong> evaluate evidence coverage, issue-detection precision, reviewer rework, validation completion, and accepted contributions—rather than counting generated pages.</li>
+          </ol>
+          <div class="panel rounded-2xl p-6 mt-7">
+            <p class="eyebrow text-blue-600 dark:text-cyan-400 mb-2">Product reflection</p>
+            <p class="text-lg font-semibold leading-relaxed">The strongest version of this product does not simply write documentation faster. It helps people make better, more traceable decisions about what should change, why it should change, and whether a contribution is ready to be shared.</p>
+          </div>
+        </section>
+
+        <footer class="border-t section-rule pt-7 flex flex-wrap items-center justify-between gap-4">
+          <a href="../index.html#case-studies" class="text-sm font-semibold text-blue-600 dark:text-cyan-400 hover:underline">← Back to portfolio case studies</a>
+          <a href="https://github.com/fastapi/fastapi/pull/16676" target="_blank" rel="noopener" class="text-sm muted hover:text-blue-600">View contribution attempt ↗</a>
+        </footer>
+      </article>
+    </div>
+  </main>
+  <script>
+    if (window.lucide) window.lucide.createIcons();
+    document.getElementById('btn-theme-toggle')?.addEventListener('click', () => {
+      const dark = document.documentElement.classList.toggle('dark');
+      try { localStorage.setItem('theme', dark ? 'dark' : 'light'); } catch (e) {}
+      if (window.lucide) window.lucide.createIcons();
+    });
+  </script>
+</body>
+</html>
