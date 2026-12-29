@@ -58,3 +58,4 @@ Instructional design storyboard for AI agent training, featuring stakeholder rol
 ## Note on assets folders
 
 The `assets/cv/`, `assets/documents/`, `assets/games/`, and `assets/learning/` folders have been cleared as their content is now integrated into the index.html single-page structure. The `assets/experience-evidence.html` file remains in the assets folder.
+# Last updated: 2026-12-29 17:32:05
